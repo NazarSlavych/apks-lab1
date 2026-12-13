@@ -1,8 +1,8 @@
 ---
-agent: build-engineer
-description: Перевіряє структуру агента, конфігурацію, складання, тести та YAML workflow. Нічого не змінює.
+name: check
+description: "Перевіряє структуру агента, конфігурацію, складання, тести та YAML workflow. Нічого не змінює."
+disable-model-invocation: true
 ---
-
 # Command: /check
 
 **Ця команда нічого не створює і не змінює.** Заборонено редагувати будь-які файли під час

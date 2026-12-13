@@ -1,11 +1,11 @@
 ---
-agent: build-engineer
-description: Створює venv-збірку, тести pytest (BasicAddition), ci.sh/ci.bat, run.sh/run.bat за skill build-and-test і запускає локальну збірку.
+name: create-build
+description: "Створює venv-збірку, тести pytest (BasicAddition), ci.sh/ci.bat, run.sh/run.bat за skill build-and-test і запускає локальну збірку."
+disable-model-invocation: true
 ---
-
 # Command: /create-build
 
-Використай skill [build-and-test](../skills/build-and-test/SKILL.md).
+Використай skill [build-and-test](../build-and-test/SKILL.md).
 
 ## Передумови
 - Виконано `/create-project`: існує `src/hello_app/core.py` з функцією `add`.

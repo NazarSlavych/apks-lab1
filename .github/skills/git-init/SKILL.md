@@ -1,8 +1,8 @@
 ---
-agent: build-engineer
-description: Перевіряє Git-репозиторій, створює або доповнює .gitignore, показує стан Git.
+name: git-init
+description: "Перевіряє Git-репозиторій, створює або доповнює .gitignore, показує стан Git."
+disable-model-invocation: true
 ---
-
 # Command: /git-init
 
 ## Передумови
