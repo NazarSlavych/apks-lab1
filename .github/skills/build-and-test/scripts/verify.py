@@ -58,14 +58,17 @@ def verify_agent() -> None:
             check(section in body, f"  {skill}: розділ «{section[3:]}»")
 
     for cmd in COMMANDS:
-        rel = f".github/prompts/{cmd}.prompt.md"
+        rel = f".github/skills/{cmd}/SKILL.md"
         body = read(rel)
+        if not body:
+            rel = f".github/prompts/{cmd}.prompt.md"
+            body = read(rel)
         check(bool(body), f"command існує: {rel}")
         if cmd != "init":
             for section in ["## Передумови", "## Дії", "## Очікувані файли", "## Перевірка", "## Повідомлення про помилку"]:
                 check(section in body, f"  {cmd}: розділ «{section[3:]}»")
 
-    init = read(".github/prompts/init.prompt.md")
+    init = read(".github/skills/init/SKILL.md")
     positions = [init.find(f"/{c}") for c in INIT_ORDER]
     check(all(p >= 0 for p in positions) and positions == sorted(positions),
           "init викликає команди в порядку: " + " → ".join(INIT_ORDER))

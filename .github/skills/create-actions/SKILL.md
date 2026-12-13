@@ -1,11 +1,11 @@
 ---
-agent: build-engineer
-description: Створює GitHub Actions workflow з matrix Windows/Linux/macOS за skill github-actions.
+name: create-actions
+description: "Створює GitHub Actions workflow з matrix Windows/Linux/macOS за skill github-actions."
+disable-model-invocation: true
 ---
-
 # Command: /create-actions
 
-Використай skill [github-actions](../skills/github-actions/SKILL.md).
+Використай skill [github-actions](../github-actions/SKILL.md).
 
 ## Передумови
 - Виконано `/create-build`: існують `ci.sh` і `ci.bat`, локальна збірка дала `CI PASSED`.

@@ -29,7 +29,7 @@ Python-застосунок, систему запуску на базі `venv`,
 - `ci.sh`, `ci.bat`, `run.sh`, `run.bat`
 - `.github/workflows/ci.yml`
 
-Файли самого агента (`.github/agents/`, `.github/prompts/`, `.github/skills/`) агент **не змінює**
+Файли самого агента (`.github/agents/`, `.github/skills/`) агент **не змінює**
 під час виконання команд. Їх змінює тільки користувач (або агент за прямим окремим проханням).
 
 ## Доступні skills

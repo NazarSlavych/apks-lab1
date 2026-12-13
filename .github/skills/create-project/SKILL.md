@@ -1,11 +1,11 @@
 ---
-agent: build-engineer
-description: Створює початковий Python Hello World за skill project-scaffold.
+name: create-project
+description: "Створює початковий Python Hello World за skill project-scaffold."
+disable-model-invocation: true
 ---
-
 # Command: /create-project
 
-Використай skill [project-scaffold](../skills/project-scaffold/SKILL.md).
+Використай skill [project-scaffold](../project-scaffold/SKILL.md).
 
 ## Передумови
 - Виконано `/git-init` (є `.gitignore`).
