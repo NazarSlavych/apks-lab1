@@ -41,8 +41,8 @@ run.bat Nazar
 ```
 .github/
   agents/build-engineer.agent.md     # manifest агента
-  prompts/*.prompt.md                # commands: git-init, create-project, create-build, create-actions, check, init
   skills/*/SKILL.md                  # skills: project-scaffold, build-and-test, github-actions
+                                     # commands (/name): git-init, create-project, create-build, create-actions, check, init
   workflows/ci.yml                   # CI: matrix ubuntu / windows / macos
 src/hello_app/                       # вихідний код
 tests/                               # pytest (test_BasicAddition та ін.)
